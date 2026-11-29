@@ -1,4 +1,4 @@
-# Revising the Select Query II
+# Select All
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -24,14 +24,10 @@ The **CITY** table is described as follows:
 **Language:** db2  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-29T14:25:58.641Z  
+**Submitted:** 2026-11-29T14:28:02.705Z  
 
 ```db2
-SELECT NAME
-FROM CITY
-WHERE COUNTRYCODE='USA'
-AND POPULATION>120000
-ORDER BY NAME;
+SELECT * FROM CITY;
 
 ```
 
