@@ -1,4 +1,4 @@
-# Weather Observation Station 1
+# Weather Observation Station 3
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -26,11 +26,12 @@ where **LAT\_N** is the northern latitude and **LONG\_W** is the western longitu
 **Language:** db2  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-29T14:35:40.024Z  
+**Submitted:** 2026-11-29T14:38:12.249Z  
 
 ```db2
-SELECT CITY,STATE
-FROM STATION;
+SELECT DISTINCT CITY
+FROM STATION
+WHERE MOD(ID,2)=0; 
 
 ```
 
