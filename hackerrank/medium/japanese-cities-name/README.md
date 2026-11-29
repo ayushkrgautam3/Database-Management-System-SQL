@@ -1,4 +1,4 @@
-# Japanese Cities' Attributes
+# Japanese Cities' Names
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -23,11 +23,11 @@ The **CITY** table is described as follows:
 **Language:** db2  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-29T14:32:31.139Z  
+**Submitted:** 2026-11-29T14:33:36.966Z  
 
 ```db2
-SELECT *
-FROM CITY
+SELECT NAME 
+FROM CITY 
 WHERE COUNTRYCODE='JPN';
 
 ```
